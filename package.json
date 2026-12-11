@@ -4,6 +4,7 @@
   "description": "Convert coordinates from Rally web stuff to GPX",
   "main": "index.js",
   "scripts": {
+    "postinstall": "patchright install chromium",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -19,9 +20,7 @@
   "dependencies": {
     "gpx-builder": "^2.2.1",
     "inquirer": "^12.9.1",
-    "puppeteer": "^25.16.0",
-    "puppeteer-extra": "^3.3.6",
-    "puppeteer-extra-plugin-stealth": "^2.11.2"
+    "patchright": "^1.65.2"
   },
   "devDependencies": {
     "eslint": "^9.33.0",
